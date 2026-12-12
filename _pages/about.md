@@ -17,6 +17,8 @@ I'm interested in AI agents for scientific discovery, LLM post-training and eval
 
 # News
 
+- **2026.12** — [Feynman-0 Flash](https://www.benchflow.ai/feynman), an agentic model for science trained with reinforcement learning on physics research tasks, is now on [arXiv](https://arxiv.org/abs/2612.07814).
+- **2026.11** — *QuOptLab*, which connects an AI agent to a simulated quantum optics laboratory where it runs, analyzes and refines experiments, is now on [arXiv](https://arxiv.org/abs/2611.32000).
 - **2026.11** — [FrontierPhysics](https://www.benchflow.ai/frontierphysics), a benchmark that evaluates AI agents on end-to-end physics research, is now on [arXiv](https://arxiv.org/abs/2611.06910). I am a core contributor.
 - **2026.10** — Our paper on an effective renormalization-group description of grokking is now on [arXiv](https://arxiv.org/abs/2610.36113).
 - **2026.07** — Our Pitt team's project on AI agents for measurement-based quantum computing is supported by the U.S. Department of Energy's [Genesis Mission](https://www.pittwire.pitt.edu/features-articles/2026/07/24/genesis-mission-ai-quantum).
@@ -25,6 +27,18 @@ I'm interested in AI agents for scientific discovery, LLM post-training and eval
 - **2026.02** — Our paper on symbolic analysis of Grover search via chain-of-thought reasoning is published in [*npj Quantum Information*](https://www.nature.com/articles/s41534-026-01195-1).
 
 # Selected Publications
+
+<strong>Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks</strong>  
+Xiangyi Li, Bingran You, Bo Liu, Wenjun Ke, Shuyi Wang, Felix Schwarzfischer, Ria Rosenauer, **Min Chen**, et al. (15 authors)  
+<span style="background-color:#FF6600; color:white; padding:3px 6px; border-radius:4px; font-weight:bold; margin-right:8px;">
+arXiv preprint</span>  
+[📄 Arxiv](https://arxiv.org/abs/2612.07814) | [🌐 Website](https://www.benchflow.ai/feynman)  
+
+<strong>QuOptLab: Advancing Quantum Optics Experiments with an AI Agent</strong>  
+Yuqing Li, Zeguan Wu, Yu Gan, **Min Chen**, Junyu Liu  
+<span style="background-color:#FF6600; color:white; padding:3px 6px; border-radius:4px; font-weight:bold; margin-right:8px;">
+arXiv preprint</span>  
+[📄 Arxiv](https://arxiv.org/abs/2611.32000)  
 
 <strong>FrontierPhysics: Evaluating Agents for End-to-End Physics Research</strong>  
 Bingran You<sup>&#42;</sup>, Wenjun Ke<sup>&#42;</sup>, Ria Rosenauer<sup>&#42;</sup>, Bo Liu<sup>&#42;</sup>, Wenbo Chen<sup>&dagger;</sup>, **Min Chen**<sup>&dagger;</sup>, Shuqi Xu<sup>&dagger;</sup>, et al. (72 authors)  
