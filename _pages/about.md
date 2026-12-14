@@ -117,7 +117,7 @@ arXiv preprint</span>
 
 # Services
 
-- Reviewer: [KDD 2024](https://kdd2024.kdd.org/), [SLLM@ICLR 2025](https://www.sparsellm.org/), [npj Quantum Information](https://www.nature.com/npjqi/), *Scientific Reports*, *ACM Transactions on Quantum Computing*, *Quantum Machine Intelligence*, *Quantum Information Processing*
+- Reviewer: [KDD 2024](https://kdd2024.kdd.org/), [SLLM@ICLR 2025](https://www.sparsellm.org/), AISTATS 2027, [npj Quantum Information](https://www.nature.com/npjqi/), *Quantum Machine Intelligence*, *Quantum Information Processing*
 
 
 <!-- A data-driven personal website
