@@ -30,7 +30,7 @@ I'm interested in AI agents for scientific discovery, LLM post-training and eval
 # Selected Publications
 
 <strong>OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</strong>  
-Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, et al. (73 authors, including **Min Chen**)  
+Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, et al.  
 <span style="background-color:#FF6600; color:white; padding:3px 6px; border-radius:4px; font-weight:bold; margin-right:8px;">
 arXiv preprint</span>  
 [📄 Arxiv](https://arxiv.org/abs/2612.18501)  
