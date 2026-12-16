@@ -17,6 +17,8 @@ I'm interested in AI agents for scientific discovery, LLM post-training and eval
 
 # News
 
+- **2026.12** — The revised version of our paper on the possible fault-tolerant advantage of quantum linear system algorithms in space, time and energy is now on [arXiv](https://arxiv.org/abs/2502.11239).
+- **2026.12** — *OpenPhysics-Bench*, a benchmark that measures whether autonomous AI agents can make verifiable progress on open problems in physics, is now on [arXiv](https://arxiv.org/abs/2612.18501). I am one of its expert reviewers.
 - **2026.12** — [Feynman-0 Flash](https://www.benchflow.ai/feynman), an agentic model for science trained with reinforcement learning on physics research tasks, is now on [arXiv](https://arxiv.org/abs/2612.07814).
 - **2026.11** — *QuOptLab*, which connects an AI agent to a simulated quantum optics laboratory where it runs, analyzes and refines experiments, is now on [arXiv](https://arxiv.org/abs/2611.32000).
 - **2026.11** — [FrontierPhysics](https://www.benchflow.ai/frontierphysics), a benchmark that evaluates AI agents on end-to-end physics research, is now on [arXiv](https://arxiv.org/abs/2611.06910). I am a core contributor.
@@ -27,6 +29,18 @@ I'm interested in AI agents for scientific discovery, LLM post-training and eval
 - **2026.02** — Our paper on symbolic analysis of Grover search via chain-of-thought reasoning is published in [*npj Quantum Information*](https://www.nature.com/articles/s41534-026-01195-1).
 
 # Selected Publications
+
+<strong>Towards identifying possible fault-tolerant advantage of quantum linear system algorithms in terms of space, time and energy</strong>  
+Yue Tu, Mark Dubynskyi, **Min Chen**, Mohammadhossein Mohammadisiahroudi, Ekaterina Riashchentceva, Jinglei Cheng, Dmitry Ryashchentsev, Tamás Terlaky, Junyu Liu  
+<span style="background-color:#FF6600; color:white; padding:3px 6px; border-radius:4px; font-weight:bold; margin-right:8px;">
+arXiv preprint</span>  
+[📄 Arxiv](https://arxiv.org/abs/2502.11239)  
+
+<strong>OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</strong>  
+Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, et al. (73 authors, including **Min Chen**)  
+<span style="background-color:#FF6600; color:white; padding:3px 6px; border-radius:4px; font-weight:bold; margin-right:8px;">
+arXiv preprint</span>  
+[📄 Arxiv](https://arxiv.org/abs/2612.18501)  
 
 <strong>Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks</strong>  
 Xiangyi Li, Bingran You, Bo Liu, Wenjun Ke, Shuyi Wang, Felix Schwarzfischer, Ria Rosenauer, **Min Chen**, et al. (15 authors)  
