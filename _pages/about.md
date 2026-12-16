@@ -29,12 +29,6 @@ I'm interested in AI agents for scientific discovery, LLM post-training and eval
 
 # Selected Publications
 
-<strong>Towards identifying possible fault-tolerant advantage of quantum linear system algorithms in terms of space, time and energy</strong>  
-Yue Tu, Mark Dubynskyi, **Min Chen**, Mohammadhossein Mohammadisiahroudi, Ekaterina Riashchentceva, Jinglei Cheng, Dmitry Ryashchentsev, Tamás Terlaky, Junyu Liu  
-<span style="background-color:#FF6600; color:white; padding:3px 6px; border-radius:4px; font-weight:bold; margin-right:8px;">
-arXiv preprint</span>  
-[📄 Arxiv](https://arxiv.org/abs/2502.11239)  
-
 <strong>OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics</strong>  
 Yixiong Chen, Yue Ma, Shujia Liang, Bo Liu, et al. (73 authors, including **Min Chen**)  
 <span style="background-color:#FF6600; color:white; padding:3px 6px; border-radius:4px; font-weight:bold; margin-right:8px;">
@@ -108,6 +102,12 @@ npj Quantum Information</span>
 <span style="background-color:#FF6600; color:white; padding:3px 6px; border-radius:4px; font-weight:bold; margin-right:8px;">
 arXiv preprint</span>  
 [📄 Arxiv](https://arxiv.org/abs/2510.22481) 
+
+<strong>Towards identifying possible fault-tolerant advantage of quantum linear system algorithms in terms of space, time and energy</strong>  
+Yue Tu, Mark Dubynskyi, **Min Chen**, Mohammadhossein Mohammadisiahroudi, Ekaterina Riashchentceva, Jinglei Cheng, Dmitry Ryashchentsev, Tamás Terlaky, Junyu Liu  
+<span style="background-color:#FF6600; color:white; padding:3px 6px; border-radius:4px; font-weight:bold; margin-right:8px;">
+arXiv preprint</span>  
+[📄 Arxiv](https://arxiv.org/abs/2502.11239)  
 
 
 # Awards & Grants
