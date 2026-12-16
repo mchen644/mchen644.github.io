@@ -17,7 +17,6 @@ I'm interested in AI agents for scientific discovery, LLM post-training and eval
 
 # News
 
-- **2026.12** — The revised version of our paper on the possible fault-tolerant advantage of quantum linear system algorithms in space, time and energy is now on [arXiv](https://arxiv.org/abs/2502.11239).
 - **2026.12** — *OpenPhysics-Bench*, a benchmark that measures whether autonomous AI agents can make verifiable progress on open problems in physics, is now on [arXiv](https://arxiv.org/abs/2612.18501). I am one of its expert reviewers.
 - **2026.12** — [Feynman-0 Flash](https://www.benchflow.ai/feynman), an agentic model for science trained with reinforcement learning on physics research tasks, is now on [arXiv](https://arxiv.org/abs/2612.07814).
 - **2026.11** — *QuOptLab*, which connects an AI agent to a simulated quantum optics laboratory where it runs, analyzes and refines experiments, is now on [arXiv](https://arxiv.org/abs/2611.32000).
